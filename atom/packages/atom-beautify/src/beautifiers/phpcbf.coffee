@@ -21,8 +21,8 @@ module.exports = class PHPCBF extends Beautifier
     {
       name: "PHPCBF"
       cmd: "phpcbf"
-      homepage: "https://github.com/squizlabs/PHP_CodeSniffer"
-      installation: "https://github.com/squizlabs/PHP_CodeSniffer#installation"
+      homepage: "https://github.com/PHPCSStandards/PHP_CodeSniffer"
+      installation: "https://github.com/PHPCSStandards/PHP_CodeSniffer#installation"
       version: {
         parse: (text) -> text.match(/version (\d+\.\d+\.\d+)/)[1]
       }
